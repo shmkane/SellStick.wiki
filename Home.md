@@ -14,6 +14,7 @@ Sell stick allows players to quickly **sell items inside a chest with just one c
 * And Much More!
 
 _Currently supporting all major versions of Factions: **FactionsUUID**, **MCore Factions**, **Legacy Factions**_
+_ASkyBlock is also supported!_
 
 ### [Click here for an example](https://i.gyazo.com/de58ebf2cfc296e3b10d7515527a02b8.mp4)
 
